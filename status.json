@@ -1,8 +1,14 @@
 {
- "last_run_epoch": 1796244542,
+ "last_run_epoch": 1796246436,
  "log": [
-  "2026-12-02 20:49:02 UTC Джерел: 36, помилок: 0, нових: 1",
-  "2026-12-02 20:49:02 UTC У інбокс додано: 1 (усього 219)"
+  "2026-12-02 21:20:36 UTC Джерел: 36, помилок: 4, нових: 9",
+  "2026-12-02 21:20:36 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-02 21:20:36 UTC   ✗ Reddit r/Games: HTTP 403"
  ],
- "errors": []
+ "errors": [
+  "2026-12-02 21:20:36 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-02 21:20:36 UTC   ✗ Reddit r/Games: HTTP 403",
+  "2026-12-02 21:20:36 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403",
+  "2026-12-02 21:20:36 UTC   ✗ Reddit r/playstation: HTTP 403"
+ ]
 }
