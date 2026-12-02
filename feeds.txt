@@ -1,0 +1,30 @@
+# Назва | URL
+Overworld | https://www.overworld.vg/feed.xml
+Gematsu | https://www.gematsu.com/feed
+VGC | https://www.videogameschronicle.com/feed/
+Push Square | https://www.pushsquare.com/feeds/latest
+Pure Xbox | https://www.purexbox.com/feeds/latest
+Nintendo Life | https://www.nintendolife.com/feeds/latest
+Insider Gaming | https://insider-gaming.com/feed/
+Xbox Wire | https://news.xbox.com/en-us/feed/
+PlayStation Blog | https://blog.playstation.com/feed/
+GameSpot | https://www.gamespot.com/feeds/news/
+IGN | https://feeds.feedburner.com/ign/all
+Eurogamer | https://www.eurogamer.net/feed
+Polygon | https://www.polygon.com/rss/index.xml
+Kotaku | https://kotaku.com/rss
+PC Gamer | https://www.pcgamer.com/rss/
+GameRant | https://gamerant.com/feed/
+TheGamer | https://www.thegamer.com/feed/
+Game Informer | https://www.gameinformer.com/rss.xml
+GamesRadar | https://www.gamesradar.com/rss/
+Automaton | https://automaton-media.com/en/feed/
+Wccftech | https://wccftech.com/feed/
+GamesIndustry.biz | https://www.gamesindustry.biz/feed
+Rock Paper Shotgun | https://www.rockpapershotgun.com/feed
+Siliconera | https://www.siliconera.com/feed/
+Noisy Pixel | https://noisypixel.net/feed/
+The Verge Games | https://www.theverge.com/rss/games/index.xml
+Reddit r/Games | https://old.reddit.com/r/Games/new/.rss
+Reddit r/GamingLeaksAndRumours | https://old.reddit.com/r/GamingLeaksAndRumours/new/.rss
+Reddit r/playstation | https://old.reddit.com/r/playstation/new/.rss
