@@ -179,7 +179,7 @@ def main():
         add = []
         for it in new:
             sc = score(it["title"], it["link"])
-            if sc < 0 or (it["src"].startswith("Bsky ") and sc < 1):
+            if sc < 0 and not it["src"].startswith("Bsky "):
                 continue
             add.append(json.dumps({"found": int(time.time()), "pub": it["date"].isoformat() if it["date"] else None,
                                    "src": it["src"], "title": it["title"], "link": it["link"], "score": sc}, ensure_ascii=False))
