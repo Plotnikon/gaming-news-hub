@@ -1,0 +1,13 @@
+{
+ "last_run_epoch": 1796243963,
+ "log": [
+  "2026-12-02 20:39:23 UTC Джерел: 29, помилок: 3, нових: 305 (перший запуск — базу заповнено без сповіщень)",
+  "2026-12-02 20:39:23 UTC   ✗ Reddit r/Games: HTTP 403",
+  "2026-12-02 20:39:23 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403"
+ ],
+ "errors": [
+  "2026-12-02 20:39:23 UTC   ✗ Reddit r/Games: HTTP 403",
+  "2026-12-02 20:39:23 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403",
+  "2026-12-02 20:39:23 UTC   ✗ Reddit r/playstation: HTTP 403"
+ ]
+}
