@@ -30,7 +30,7 @@ Reddit r/GamingLeaksAndRumours | https://old.reddit.com/r/GamingLeaksAndRumours/
 Reddit r/playstation | https://old.reddit.com/r/playstation/new/.rss
 Bsky Tom Warren | https://bsky.app/profile/tomwarren.co.uk/rss
 Bsky Jason Schreier | https://bsky.app/profile/jasonschreier.bsky.social/rss
-Bsky Jez Corden | https://bsky.app/profile/jezcorden.com/rss
+Bsky Jez Corden | https://bsky.app/profile/jezcorden.bsky.social/rss
 Bsky Stephen Totilo | https://bsky.app/profile/stephentotilo.bsky.social/rss
 Bsky Tom Henderson | https://bsky.app/profile/tomhenderson.bsky.social/rss
 Bsky Imran Khan | https://bsky.app/profile/imrankhan.bsky.social/rss
