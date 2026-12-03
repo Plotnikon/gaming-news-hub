@@ -25,9 +25,6 @@ Rock Paper Shotgun | https://www.rockpapershotgun.com/feed
 Siliconera | https://www.siliconera.com/feed/
 Noisy Pixel | https://noisypixel.net/feed/
 The Verge Games | https://www.theverge.com/rss/games/index.xml
-Reddit r/Games | https://old.reddit.com/r/Games/new/.rss
-Reddit r/GamingLeaksAndRumours | https://old.reddit.com/r/GamingLeaksAndRumours/new/.rss
-Reddit r/playstation | https://old.reddit.com/r/playstation/new/.rss
 Bsky Tom Warren | https://bsky.app/profile/tomwarren.co.uk/rss
 Bsky Jason Schreier | https://bsky.app/profile/jasonschreier.bsky.social/rss
 Bsky Jez Corden | https://bsky.app/profile/jezcorden.bsky.social/rss
