@@ -1,13 +1,13 @@
 {
- "last_run_epoch": 1796304901,
+ "last_run_epoch": 1796306862,
  "log": [
-  "2026-12-03 13:35:00 UTC Джерел: 36, помилок: 3, нових: 11",
-  "2026-12-03 13:35:00 UTC   ✗ Reddit r/Games: HTTP 403",
-  "2026-12-03 13:35:00 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403"
+  "2026-12-03 14:07:41 UTC Джерел: 36, помилок: 3, нових: 26",
+  "2026-12-03 14:07:41 UTC   ✗ Reddit r/Games: HTTP 403",
+  "2026-12-03 14:07:41 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403"
  ],
  "errors": [
-  "2026-12-03 13:35:00 UTC   ✗ Reddit r/Games: HTTP 403",
-  "2026-12-03 13:35:00 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403",
-  "2026-12-03 13:35:00 UTC   ✗ Reddit r/playstation: HTTP 403"
+  "2026-12-03 14:07:41 UTC   ✗ Reddit r/Games: HTTP 403",
+  "2026-12-03 14:07:41 UTC   ✗ Reddit r/GamingLeaksAndRumours: HTTP 403",
+  "2026-12-03 14:07:41 UTC   ✗ Reddit r/playstation: HTTP 403"
  ]
 }
