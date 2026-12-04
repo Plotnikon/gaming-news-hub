@@ -1,11 +1,8 @@
 {
- "last_run_epoch": 1796360465,
+ "last_run_epoch": 1796361970,
  "log": [
-  "2026-12-04 05:01:01 UTC Джерел: 33, помилок: 1, нових: 151",
-  "2026-12-04 05:01:01 UTC   ✗ GamesRadar: curl: (28) Connection timed out after 20002 milliseconds",
-  "2026-12-04 05:01:01 UTC У інбокс додано: 133 (усього 813)"
+  "2026-12-04 05:26:09 UTC Джерел: 33, помилок: 0, нових: 8",
+  "2026-12-04 05:26:09 UTC У інбокс додано: 6 (усього 819)"
  ],
- "errors": [
-  "2026-12-04 05:01:01 UTC   ✗ GamesRadar: curl: (28) Connection timed out after 20002 milliseconds"
- ]
+ "errors": []
 }
