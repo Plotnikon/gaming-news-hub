@@ -72,15 +72,20 @@ def fetch(name, url):
         t = strip(el.tag)
         if t not in ("item", "entry"):
             continue
-        title = link = date = None
+        title = link = date = desc = None
         for c in el:
             ct = strip(c.tag)
             if ct == "title":
                 title = (c.text or "").strip()
+            elif ct == "description" and name.startswith("Bsky "):
+                desc = (c.text or "").strip()
             elif ct == "link":
                 link = c.attrib.get("href") or (c.text or "").strip()
             elif ct in ("pubDate", "published", "updated", "date") and not date:
                 date = c.text
+        if not title and desc:
+            title = re.sub(r"<[^>]+>", " ", desc)
+            title = re.sub(r"\s+", " ", title).strip()[:200]
         if title and link:
             items.append({"src": name, "title": re.sub(r"\s+", " ", title), "link": link, "date": parse_date(date)})
     return items
@@ -179,7 +184,7 @@ def main():
         add = []
         for it in new:
             sc = score(it["title"], it["link"])
-            if sc < 0 and not it["src"].startswith("Bsky "):
+            if sc < 0:
                 continue
             add.append(json.dumps({"found": int(time.time()), "pub": it["date"].isoformat() if it["date"] else None,
                                    "src": it["src"], "title": it["title"], "link": it["link"], "score": sc}, ensure_ascii=False))
