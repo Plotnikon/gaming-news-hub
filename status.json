@@ -1,11 +1,8 @@
 {
- "last_run_epoch": 1796759725,
+ "last_run_epoch": 1796760047,
  "log": [
-  "2026-12-08 19:55:25 UTC Джерел: 33, помилок: 1, нових: 18",
-  "2026-12-08 19:55:25 UTC   ✗ PlayStation Blog: curl: (28) Operation timed out after 20002 milliseconds with",
-  "2026-12-08 19:55:25 UTC У інбокс додано: 14 (усього 755)"
+  "2026-12-08 20:00:46 UTC Джерел: 33, помилок: 0, нових: 9",
+  "2026-12-08 20:00:46 UTC У інбокс додано: 8 (усього 763)"
  ],
- "errors": [
-  "2026-12-08 19:55:25 UTC   ✗ PlayStation Blog: curl: (28) Operation timed out after 20002 milliseconds with"
- ]
+ "errors": []
 }
