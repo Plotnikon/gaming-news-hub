@@ -1,8 +1,13 @@
 {
- "last_run_epoch": 1796682508,
+ "last_run_epoch": 1796706062,
  "log": [
-  "2026-12-07 22:28:27 UTC Джерел: 33, помилок: 0, нових: 32",
-  "2026-12-07 22:28:27 UTC У інбокс додано: 20 (усього 479)"
+  "2026-12-08 05:01:01 UTC Джерел: 33, помилок: 3, нових: 57",
+  "2026-12-08 05:01:01 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-08 05:01:01 UTC   ✗ GamesRadar: curl: (28) Connection timed out after 20000 milliseconds"
  ],
- "errors": []
+ "errors": [
+  "2026-12-08 05:01:01 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-08 05:01:01 UTC   ✗ GamesRadar: curl: (28) Connection timed out after 20000 milliseconds",
+  "2026-12-08 05:01:01 UTC   ✗ The Verge Games: curl: (28) Connection timed out after 20002 milliseconds"
+ ]
 }
