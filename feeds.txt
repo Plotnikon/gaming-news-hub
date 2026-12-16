@@ -39,7 +39,4 @@ Nintenderos ES | https://www.nintenderos.com/feed/
 4Gamer JP | https://www.4gamer.net/rss/index.xml
 Dexerto | https://www.dexerto.com/feed/
 PlayStation LifeStyle | https://www.playstationlifestyle.net/feed/
-PPE.pl | https://www.ppe.pl/rss/news.xml
 Game Spark EN | https://www.gamespark.jp/rss/index.rdf
-GameStar DE | https://www.gamestar.de/rss/gamestar.rss
-Multiplayer.it | https://multiplayer.it/rss/notizie.xml
