@@ -1,16 +1,14 @@
 {
- "last_run_epoch": 1797408764,
+ "last_run_epoch": 1797408864,
  "log": [
-  "2026-12-16 08:12:42 UTC Джерел: 45, помилок: 6, нових: 63",
-  "2026-12-16 08:12:42 UTC   ✗ Noisy Pixel: HTTP 202",
-  "2026-12-16 08:12:42 UTC   ✗ GameStar DE: HTTP 403"
+  "2026-12-16 08:14:23 UTC Джерел: 44, помилок: 4, нових: 21",
+  "2026-12-16 08:14:23 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-16 08:14:23 UTC   ✗ GameStar DE: HTTP 403"
  ],
  "errors": [
-  "2026-12-16 08:12:42 UTC   ✗ Noisy Pixel: HTTP 202",
-  "2026-12-16 08:12:42 UTC   ✗ GameStar DE: HTTP 403",
-  "2026-12-16 08:12:42 UTC   ✗ PPE.pl: HTTP 404",
-  "2026-12-16 08:12:42 UTC   ✗ Everyeye IT: HTTP 403",
-  "2026-12-16 08:12:42 UTC   ✗ Multiplayer.it: syntax error: line 16, column 0",
-  "2026-12-16 08:12:42 UTC   ✗ Game Spark EN: HTTP 404"
+  "2026-12-16 08:14:23 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-16 08:14:23 UTC   ✗ GameStar DE: HTTP 403",
+  "2026-12-16 08:14:23 UTC   ✗ PPE.pl: HTTP 404",
+  "2026-12-16 08:14:23 UTC   ✗ Multiplayer.it: HTTP 404"
  ]
 }
