@@ -33,14 +33,13 @@ Bsky Tom Henderson | https://bsky.app/profile/tomhenderson.bsky.social/rss
 Bsky Imran Khan | https://bsky.app/profile/imrankhan.bsky.social/rss
 Bsky Insider Gaming | https://bsky.app/profile/insider-gaming.com/rss
 GRYOnline PL | https://www.gry-online.pl/rss/news.xml
-PPE.pl | https://www.ppe.pl/rss.xml
 CD-Action PL | https://cdaction.pl/feed
-GameStar DE | https://www.gamestar.de/news/rss/news.rss
 Gameblog FR | https://www.gameblog.fr/rss.php
-Multiplayer.it | https://multiplayer.it/feed/
-Everyeye IT | https://www.everyeye.it/feed/
 Nintenderos ES | https://www.nintenderos.com/feed/
-Game Spark EN | https://en.gamespark.jp/feed
 4Gamer JP | https://www.4gamer.net/rss/index.xml
 Dexerto | https://www.dexerto.com/feed/
 PlayStation LifeStyle | https://www.playstationlifestyle.net/feed/
+PPE.pl | https://www.ppe.pl/rss/news.xml
+Game Spark EN | https://www.gamespark.jp/rss/index.rdf
+GameStar DE | https://www.gamestar.de/rss/gamestar.rss
+Multiplayer.it | https://multiplayer.it/rss/notizie.xml
