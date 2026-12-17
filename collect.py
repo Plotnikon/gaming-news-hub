@@ -143,7 +143,11 @@ def html_to_text(html):
         body = "\n".join(parts)
     body = H.unescape(body)
     body = re.sub(r"[ \t]+", " ", body).strip()
-    return (("[meta] " + meta + "\n") if meta else "") + body[:9000]
+    img = ""
+    m = re.search(r'<meta[^>]+(?:property|name)=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)', html, re.I) or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']og:image["\']', html, re.I)
+    if m:
+        img = H.unescape(m.group(1)).strip()
+    return (("[img] " + img + "\n") if img else "") + (("[meta] " + meta + "\n") if meta else "") + body[:9000]
 
 def fetch_text(link):
     try:
