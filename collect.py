@@ -103,6 +103,85 @@ def score(title, link=""):
 def norm(title):
     return re.sub(r"[^a-z0-9а-яі]+", " ", title.lower()).strip()
 
+
+SKIP_TEXT_DOMAINS = ("polygon.com", "rockpapershotgun.com", "ign.com", "eurogamer.net", "pcgames.de", "hobbyconsolas.com",
+                     "meristation", "digitalfoundry", "gamesindustry.biz", "ixbt", "tass.", "reddit.com", "bsky.", "youtube.com",
+                     "gamespark.jp", "4gamer.net", "gry-online.pl")
+
+def html_to_text(html):
+    import html as H
+    meta = ""
+    m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:description|description)["\'][^>]+content=["\']([^"\']+)', html, re.I)
+    if m:
+        meta = H.unescape(m.group(1)).strip()
+    body = ""
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', html, re.S | re.I):
+        try:
+            j = json.loads(m.group(1))
+        except Exception:
+            continue
+        stack = [j]
+        while stack:
+            x = stack.pop()
+            if isinstance(x, dict):
+                if isinstance(x.get("articleBody"), str) and len(x["articleBody"]) > len(body):
+                    body = x["articleBody"]
+                stack.extend(x.values())
+            elif isinstance(x, list):
+                stack.extend(x)
+    if len(body) < 400:
+        h = re.sub(r"(?is)<(script|style|nav|footer|aside|form|noscript|svg|header)[^>]*>.*?</\1>", " ", html)
+        a = re.search(r"(?is)<article[^>]*>(.*?)</article>", h)
+        if a:
+            h = a.group(1)
+        parts = []
+        for m in re.finditer(r"(?is)<(p|h2|h3|li)[^>]*>(.*?)</\1>", h):
+            t = re.sub(r"(?s)<[^>]+>", " ", m.group(2))
+            t = re.sub(r"\s+", " ", H.unescape(t)).strip()
+            if len(t) > 25:
+                parts.append(t)
+        body = "\n".join(parts)
+    body = H.unescape(body)
+    body = re.sub(r"[ \t]+", " ", body).strip()
+    return (("[meta] " + meta + "\n") if meta else "") + body[:9000]
+
+def fetch_text(link):
+    try:
+        data = curl(link, timeout=15)
+        html = data.decode("utf-8", "ignore")
+        return html_to_text(html)
+    except Exception as e:
+        return "ERR " + str(e)[:60]
+
+def save_article_texts(items):
+    """Тексти статей для Claude (без запитів дозволу): articles.jsonl, зберігаємо 48 год."""
+    F = os.path.join(BASE, "articles.jsonl")
+    keep_after = time.time() - 48 * 3600
+    old = []
+    if os.path.exists(F):
+        for ln in open(F, encoding="utf-8"):
+            try:
+                if json.loads(ln).get("found", 0) > keep_after:
+                    old.append(ln.rstrip("\n"))
+            except Exception:
+                pass
+    todo = [it for it in items if not any(d in it["link"].lower() for d in SKIP_TEXT_DOMAINS)][:60]
+    out = []
+    t0 = time.time()
+    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        futs = {ex.submit(fetch_text, it["link"]): it for it in todo}
+        for f in cf.as_completed(futs, timeout=200):
+            it = futs[f]
+            try:
+                txt = f.result()
+            except Exception as e:
+                txt = "ERR " + str(e)[:60]
+            out.append(json.dumps({"found": int(time.time()), "src": it["src"], "title": it["title"], "link": it["link"], "text": txt}, ensure_ascii=False))
+    ok = sum(1 for o in out if '"text": "ERR' not in o and '"text": ""' not in o)
+    log(f"Тексти статей: {ok}/{len(todo)} за {int(time.time()-t0)} с")
+    with open(F, "w", encoding="utf-8") as f:
+        f.write("\n".join(old + out) + ("\n" if old or out else ""))
+
 def send(text):
     return
 
@@ -191,6 +270,10 @@ def main():
         with open(INBOX, "w", encoding="utf-8") as f:
             f.write("\n".join(old + add) + ("\n" if old or add else ""))
         log(f"У інбокс додано: {len(add)} (усього {len(old) + len(add)})")
+        try:
+            save_article_texts([it for it in new if score(it["title"], it["link"]) >= 0])
+        except Exception as e:
+            log(f"Тексти статей: помилка {str(e)[:80]}")
     if first_run and not DRY:
         seen["_reddit_ts"] = reddit_ts
         json.dump(seen, open(STATE_F, "w", encoding="utf-8"))
