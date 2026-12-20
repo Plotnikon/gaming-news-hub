@@ -1,9 +1,12 @@
 {
- "last_run_epoch": 1797764458,
+ "last_run_epoch": 1797771543,
  "log": [
-  "2026-12-20 11:00:56 UTC Джерел: 41, помилок: 0, нових: 32",
-  "2026-12-20 11:00:56 UTC У інбокс додано: 25 (усього 803)",
-  "2026-12-20 11:00:57 UTC Тексти статей: 12/12 за 0 с"
+  "2026-12-20 12:59:03 UTC Джерел: 41, помилок: 2, нових: 17",
+  "2026-12-20 12:59:03 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-20 12:59:03 UTC   ✗ Nintenderos ES: curl: (28) Connection timed out after 20002 milliseconds"
  ],
- "errors": []
+ "errors": [
+  "2026-12-20 12:59:03 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-20 12:59:03 UTC   ✗ Nintenderos ES: curl: (28) Connection timed out after 20002 milliseconds"
+ ]
 }
