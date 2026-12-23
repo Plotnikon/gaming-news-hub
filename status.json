@@ -1,9 +1,13 @@
 {
- "last_run_epoch": 1798058953,
+ "last_run_epoch": 1798059046,
  "log": [
-  "2026-12-23 20:49:12 UTC Джерел: 41, помилок: 0, нових: 11",
-  "2026-12-23 20:49:12 UTC У інбокс додано: 7 (усього 1024)",
-  "2026-12-23 20:49:12 UTC Тексти статей: 3/3 за 0 с"
+  "2026-12-23 20:50:46 UTC Джерел: 41, помилок: 3, нових: 0",
+  "2026-12-23 20:50:46 UTC   ✗ GameRant: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_",
+  "2026-12-23 20:50:46 UTC   ✗ Polygon: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_"
  ],
- "errors": []
+ "errors": [
+  "2026-12-23 20:50:46 UTC   ✗ GameRant: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_",
+  "2026-12-23 20:50:46 UTC   ✗ Polygon: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_",
+  "2026-12-23 20:50:46 UTC   ✗ TheGamer: curl: (92) HTTP/2 stream 1 was not closed cleanly: PROTOCOL_"
+ ]
 }
