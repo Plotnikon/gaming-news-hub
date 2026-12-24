@@ -40,3 +40,29 @@ Nintenderos ES | https://www.nintenderos.com/feed/
 Dexerto | https://www.dexerto.com/feed/
 PlayStation LifeStyle | https://www.playstationlifestyle.net/feed/
 Game Spark EN | https://www.gamespark.jp/rss/index.rdf
+GameStar DE | https://www.gamestar.de/news/rss/news.rss
+GamePro DE | https://www.gamepro.de/rss/news.xml
+4Players DE | https://www.4players.de/4players.php/rss/news
+Jeuxvideo FR | https://www.jeuxvideo.com/rss/rss.xml
+Vandal ES | https://vandal.elespanol.com/xml.cgi
+3DJuegos ES | https://www.3djuegos.com/rss/
+Multiplayer IT | https://multiplayer.it/rss/news.xml
+Everyeye IT | https://www.everyeye.it/rss/
+Eurogamer PL | https://www.eurogamer.pl/feed
+PPE PL | https://www.ppe.pl/rss.xml
+Games CZ | https://games.tiscali.cz/rss
+VG247 | https://www.vg247.com/feed
+Destructoid | https://www.destructoid.com/feed/
+Windows Central | https://www.windowscentral.com/gaming/rss
+DualShockers | https://www.dualshockers.com/feed/
+GamingBolt | https://gamingbolt.com/feed
+MP1st | https://mp1st.com/feed
+PlayStation Universe | https://www.psu.com/feed/
+Tech4Gamers | https://tech4gamers.com/feed/
+GodisaGeek | https://godisageek.com/feed/
+ComicBook Gaming | https://comicbook.com/gaming/feed/
+Metro Gaming UK | https://metro.co.uk/gaming/feed/
+GamingBible | https://www.gamingbible.com/feed
+TweakTown Gaming | https://www.tweaktown.com/rss/gaming.xml
+IGN Brasil | https://br.ign.com/feed.xml
+Voxel BR | https://www.tecmundo.com.br/voxel/feed
