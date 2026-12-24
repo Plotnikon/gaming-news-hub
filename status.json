@@ -1,9 +1,23 @@
 {
- "last_run_epoch": 1798107347,
+ "last_run_epoch": 1798108929,
  "log": [
-  "2026-12-24 10:15:45 UTC Джерел: 41, помилок: 0, нових: 21",
-  "2026-12-24 10:15:45 UTC У інбокс додано: 18 (усього 1006)",
-  "2026-12-24 10:15:46 UTC Тексти статей: 7/7 за 1 с"
+  "2026-12-24 10:42:07 UTC Джерел: 67, помилок: 13, нових: 36",
+  "2026-12-24 10:42:07 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-24 10:42:07 UTC   ✗ GameStar DE: HTTP 403"
  ],
- "errors": []
+ "errors": [
+  "2026-12-24 10:42:07 UTC   ✗ Noisy Pixel: HTTP 202",
+  "2026-12-24 10:42:07 UTC   ✗ GameStar DE: HTTP 403",
+  "2026-12-24 10:42:07 UTC   ✗ GamePro DE: HTTP 403",
+  "2026-12-24 10:42:07 UTC   ✗ 3DJuegos ES: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ 4Players DE: curl: (60) SSL: no alternative certificate subject name matc",
+  "2026-12-24 10:42:07 UTC   ✗ Multiplayer IT: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ PPE PL: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ Games CZ: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ GamingBible: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ TweakTown Gaming: not well-formed (invalid token): line 1, column 798",
+  "2026-12-24 10:42:07 UTC   ✗ Voxel BR: HTTP 204",
+  "2026-12-24 10:42:07 UTC   ✗ Windows Central: HTTP 404",
+  "2026-12-24 10:42:07 UTC   ✗ GodisaGeek: not well-formed (invalid token): line 5952, column 15"
+ ]
 }
