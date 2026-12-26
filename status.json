@@ -1,11 +1,12 @@
 {
- "last_run_epoch": 1798258454,
+ "last_run_epoch": 1798261277,
  "log": [
-  "2026-12-26 04:14:12 UTC Джерел: 55, помилок: 1, нових: 22",
-  "2026-12-26 04:14:12 UTC   ✗ Everyeye IT: HTTP 403",
-  "2026-12-26 04:14:12 UTC У інбокс додано: 17 (усього 718)"
+  "2026-12-26 05:01:16 UTC Джерел: 55, помилок: 2, нових: 3",
+  "2026-12-26 05:01:16 UTC   ✗ Everyeye IT: HTTP 403",
+  "2026-12-26 05:01:16 UTC   ✗ Nintenderos ES: curl: (28) Connection timed out after 20002 milliseconds"
  ],
  "errors": [
-  "2026-12-26 04:14:12 UTC   ✗ Everyeye IT: HTTP 403"
+  "2026-12-26 05:01:16 UTC   ✗ Everyeye IT: HTTP 403",
+  "2026-12-26 05:01:16 UTC   ✗ Nintenderos ES: curl: (28) Connection timed out after 20002 milliseconds"
  ]
 }
