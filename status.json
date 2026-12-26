@@ -1,11 +1,9 @@
 {
- "last_run_epoch": 1798317325,
+ "last_run_epoch": 1798317948,
  "log": [
-  "2026-12-26 20:35:22 UTC Джерел: 55, помилок: 1, нових: 33",
-  "2026-12-26 20:35:22 UTC   ✗ PlayStation Universe: not well-formed (invalid token): line 10, column 75",
-  "2026-12-26 20:35:22 UTC У інбокс додано: 18 (усього 605)"
+  "2026-12-26 20:45:47 UTC Джерел: 55, помилок: 0, нових: 2",
+  "2026-12-26 20:45:47 UTC У інбокс додано: 1 (усього 606)",
+  "2026-12-26 20:45:48 UTC Тексти статей: 1/1 за 0 с"
  ],
- "errors": [
-  "2026-12-26 20:35:22 UTC   ✗ PlayStation Universe: not well-formed (invalid token): line 10, column 75"
- ]
+ "errors": []
 }
