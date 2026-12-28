@@ -1,13 +1,9 @@
 {
- "last_run_epoch": 1798479992,
+ "last_run_epoch": 1798485363,
  "log": [
-  "2026-12-28 17:46:29 UTC Джерел: 55, помилок: 3, нових: 54",
-  "2026-12-28 17:46:29 UTC   ✗ Noisy Pixel: HTTP 202",
-  "2026-12-28 17:46:29 UTC   ✗ PlayStation Universe: HTTP 403"
+  "2026-12-28 19:15:59 UTC Джерел: 55, помилок: 0, нових: 68",
+  "2026-12-28 19:15:59 UTC У інбокс додано: 49 (усього 678)",
+  "2026-12-28 19:16:01 UTC Тексти статей: 36/38 за 2 с"
  ],
- "errors": [
-  "2026-12-28 17:46:29 UTC   ✗ Noisy Pixel: HTTP 202",
-  "2026-12-28 17:46:29 UTC   ✗ PlayStation Universe: HTTP 403",
-  "2026-12-28 17:46:29 UTC   ✗ Nintenderos ES: curl: (28) Connection timed out after 20001 milliseconds"
- ]
+ "errors": []
 }
